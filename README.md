@@ -69,8 +69,8 @@ A **console-based 2D shooting game** built in **C++**, where the player controls
 ## 📂 File Structure
 
 ```id="a8x9pl"
-main.cpp          # Game source code
-highscore.txt     # Stores highest score
+JohnRambo.cpp          # Game source code
+top_scores.txt     # Stores highest score
 ```
 
 ---
